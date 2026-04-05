@@ -1,0 +1,15 @@
+<p>Import { useState } from &ldquo;react&rdquo;; import { motion } from &ldquo;framer-motion&rdquo;; import { Card, CardContent } from &ldquo;@/components/ui/card&rdquo;; import { Button } from &ldquo;@/components/ui/button&rdquo;;</p>
+<p>&nbsp;</p>
+<p>Export default function MonthsarySite() { const [page, setPage] = useState(0);</p>
+<p>&nbsp;</p>
+<p>Const pages = [ { title: &ldquo;Hi Love <span>💖</span>&rdquo;, content: &ldquo;Happy 23<sup>rd</sup> Monthsary! I made this just for you. ***** next okay? <span>🥺</span>&rdquo; }, { title: &ldquo;Do you remember?&rdquo;, content: &ldquo;The first time we talked, laughed, and stayed up late&hellip; those moments are still my favorite.&rdquo; }, { title: &ldquo;I hope the feelings you &nbsp;had for me is the same as before&rdquo;, content: &ldquo;I hope you can still be silly with me and kiss me passionately like the night of our junior prom.&rdquo; }, { title: &ldquo;Thank You&rdquo;, content: &ldquo;For staying, for loving me, and for choosing me every single day.&rdquo; }, { title: &ldquo;I Love You&rdquo;, content: &ldquo;No matter what happens, I&rsquo;ll always be here for you. You&rsquo;re my favorite person. <span>💕</span>&rdquo; } ];</p>
+<p>&nbsp;</p>
+<p><img src="img1775417698.jpg"></p>
+<p><img src="img1775417736.jpg"></p>
+<p><img src="img1775417783.jpg"></p>
+<p><br></p>
+<p><br></p>
+<p>Const nextPage = () =&gt; { if (page &lt; pages.length &ndash; 1) setPage(page + 1); };</p>
+<p>&nbsp;</p>
+<p>Return ( &lt;div className=&rdquo;flex items-center justify-center min-h-screen bg-gradient-to-br from-pink-200 to-purple-300 p-4&rdquo;&gt; &lt;motion.div key={page} initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }} className=&rdquo;w-full max-w-md&rdquo; &gt; &lt;Card className=&rdquo;rounded-2xl shadow-xl text-center&rdquo;&gt; &lt;CardContent className=&rdquo;p-6&rdquo;&gt; &lt;h1 className=&rdquo;text-2xl font-bold mb-4&rdquo;&gt;{pages[page].title}&lt;/h1&gt; &lt;p className=&rdquo;mb-6&rdquo;&gt;{pages[page].content}&lt;/p&gt; {page &lt; pages.length &ndash; 1 ? ( &lt;Button onClick={nextPage}&gt;Next <span>💌</span>&lt;/Button&gt; ) : ( &lt;p className=&rdquo;font-semibold&rdquo;&gt;Forever ***** <span>❤️</span>&lt;/p&gt; )} &lt;/CardContent&gt; &lt;/Card&gt; &lt;/motion.div&gt; &lt;/div&gt; ); }</p>
+<div style="color: red">Word to HTML trial - please <a href="https://wordtohtml.net/site/payment">Go PRO</a> to get whole HTML.</div>
